@@ -83,6 +83,7 @@
 - [Bottender](https://bottender.js.org/)
 - [vConsole](https://github.com/Tencent/vConsole)
 - [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot)
+- [yoio](https://github.com/bitchballout/yoio-bot) - 巴西開源規則式聊天機器人（Android，無 AI，MIT）
 
 ## LINE
 
