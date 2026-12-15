@@ -20,6 +20,7 @@
 - [Telegram API document](https://core.telegram.org/bots/api)
 - [Twitch IRC chatbot](https://dev.twitch.tv/docs/irc)
 - [Discord](https://discord.com/developers/docs/intro)
+- [VideoChat.im — Browser Video Chat & Omezy Review](https://videochat.im/omezy-review)
 
 # Chatbots
 
