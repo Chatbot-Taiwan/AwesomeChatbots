@@ -69,6 +69,7 @@
 
 - [Bottender](https://bottender.js.org/)
 - [vConsole](https://github.com/Tencent/vConsole)
+- [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot)
 
 ## LINE
 
