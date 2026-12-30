@@ -151,6 +151,7 @@
 
 ## AI 相關 (Artificial Intelligence Realted)
 
+- [Alook](https://alook.ai/chatgpt-group-chat) - Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents (Claude Code, Codex, OpenCode).
 - [Azure Cognitive Service](https://azure.microsoft.com/zh-tw/services/cognitive-services/)
 - [Dialogflow](https://cloud.google.com/dialogflow/docs)
 - [LUIS](https://www.luis.ai/)
